@@ -3,4 +3,4 @@
 3. Reference Sprite and Glyphs URL
 4. Choose Style Renderer (e.g. MapboxGL JS)
 
-![Style Settings](service-tileservergl/img/stylesettings.PNG)
+[[https://github.com/geoadmin/service-tileservergl/blob/master/img/stylesettings.PNG]]
