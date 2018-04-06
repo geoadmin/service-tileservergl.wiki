@@ -8,4 +8,5 @@
    * Raster: Raster map textures such as satellite imagery
    * Circle: A filled circle   
    * Fill Extrusion: An extruded (3D) polygon
-4. 
+4. Reference a predefined [data source] (https://www.mapbox.com/mapbox-gl-js/style-spec#layer-source) in `Source`
+5. Chose [source layer] (https://www.mapbox.com/mapbox-gl-js/style-spec#layer-source-layer) in `Source Layer`
