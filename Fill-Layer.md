@@ -1,1 +1,1 @@
-1. 
+1. Create a [new Layer](Add-Layer) and chose _Fill_ as `Type`
