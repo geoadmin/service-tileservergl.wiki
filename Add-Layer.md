@@ -8,6 +8,6 @@
    * Raster: Raster map textures such as satellite imagery
    * Circle: A filled circle   
    * Fill Extrusion: An extruded (3D) polygon
-4. Reference a [data source](https://www.mapbox.com/mapbox-gl-js/style-spec#layer-source) in `Source` which has been predefined in the [data source list](****Define-Data-Sources)
+4. Reference a [data source](https://www.mapbox.com/mapbox-gl-js/style-spec#layer-source) in `Source` which has been predefined in the [****data source list](Define-Data-Sources)
 5. Chose [source layer](https://www.mapbox.com/mapbox-gl-js/style-spec#layer-source-layer) in `Source Layer`
 6. Click `Add Layer` to add the layer to your layer list
