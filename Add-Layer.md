@@ -10,3 +10,4 @@
    * Fill Extrusion: An extruded (3D) polygon
 4. Reference a predefined [data source](https://www.mapbox.com/mapbox-gl-js/style-spec#layer-source) in `Source`
 5. Chose [source layer](https://www.mapbox.com/mapbox-gl-js/style-spec#layer-source-layer) in `Source Layer`
+6. Click `Add Layer` to add the layer to your layer list
