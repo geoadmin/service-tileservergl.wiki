@@ -11,3 +11,7 @@
    5. [Setup a Marker Symbol Layer](Marker-Layer)
    6. [Setup a Label Layer](Labels)
    7. [Setup a Raster Layer](Raster-Layer)
+
+### Exporting Style
+
+### Opening existing Style
