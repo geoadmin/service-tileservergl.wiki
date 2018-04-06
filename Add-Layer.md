@@ -1,0 +1,11 @@
+1. Click `Add Layer` in the left sidebar 
+2. Define layer name in the `ID` field
+3. Chose the rendering type of this layer in `Type` field
+   * Background: The background color or pattern of the map
+   * Fill: A filled polygon with an optional stroked border
+   * Line: A stroked line
+   * Symbol: An icon or a text label
+   * Raster: Raster map textures such as satellite imagery
+   * Circle: A filled circle   
+   * Fill Extrusion: An extruded (3D) polygon
+4. 
