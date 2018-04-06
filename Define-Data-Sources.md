@@ -5,3 +5,5 @@
    * Raster: A raster tile source
    * GeoJSON: A GeoJSON source. Data must be provided via a "data"property, whose value can be a URL or inline GeoJSON
 4. Reference the TileJSON in `TileJSON URL`
+
+[[https://github.com/geoadmin/service-tileservergl/blob/master/img/sources.PNG]]
