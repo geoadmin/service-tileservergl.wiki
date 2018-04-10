@@ -14,19 +14,23 @@ See: [https://github.com/mapbox/spritezero-cli](https://github.com/mapbox/sprite
 
 Check, if `spritezero` is already installed on your linux instance:
 
-`$ spritezero`
-
+```bash
+$ spritezero
+```
 
 Install spritezero if needed:
 
-`$ npm install -g @mapbox/spritezero-cli`
+```bash
+$ npm install -g @mapbox/spritezero-cli
+```
 
 or
 
-`$ sudo npm install -g @mapbox/spritezero-cli`
+```bash
+$ sudo npm install -g @mapbox/spritezero-cli
+```
 
-
-If `npm` is missing, ask your "admin"... ;)
+*If `npm` is missing, ask your "admin"... ;)*
 
 
 ## Generating the sprites
