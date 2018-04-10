@@ -43,6 +43,4 @@ file:\\v0t0020a.adr.admin.ch\kogis\igeb\BGDI\bgdiscratch\vib2d\style\icons\
 
 Start a PuTTY session on `data-1.dev.lt.admin.ch` and copy the icons to your linux instance:
 
-:
-:
-:
+*to be continued...*
