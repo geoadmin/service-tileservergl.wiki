@@ -30,24 +30,24 @@ If `npm` is missing, ask your "admin"... ;)
 
 All icons used on the maps on the tile server will be combined in just one single sprite file.
 
-Create the following path in your home directory of your Linux instance:
+Create the following path in your home directory of your Linux instance ('foobar' is a placeholder for e.g. the project's name):
 ```bash
-$ mkdir -p vib2d/icons/svg
+$ mkdir -p foobar/icons/svg
 ```
 
 Copy all the SVG icon files to be putted in the sprite file to the following BGDI scratch folder:
 ```
-file:\\v0t0020a.adr.admin.ch\kogis\igeb\BGDI\bgdiscratch\vib2d\icons\svg
+file:\\???\foobar\icons\svg
 ```
 
-Start a PuTTY session on `data-1.dev.lt.admin.ch` and copy the SVG icons from the scratch folder to your Linux instance (example user@ip, path: youser@192.168.1.123, ~/vib2d/icons/svg):
+Start a PuTTY session on the Linux instance `!!!` and copy the SVG icons from the scratch folder to your Linux instance (example user@ip, path: youser@192.168.1.123, ~/foobar/icons/svg):
 ```bash
-$ scp -r /var/local/scratch/vib2d/icons/svg youser@192.168.1.123:/home/youser/vib2d/icons
+$ scp -r /var/local/scratch/foobar/icons/svg youser@192.168.1.123:/home/youser/foobar/icons
 ```
 
 Change to the icons folder on your Linux instance:
 ```bash
-$ cd vib2d/icons
+$ cd foobar/icons
 ```
 
 Generate the sprites for standard and for higher resolution:
@@ -85,12 +85,12 @@ It seems to be best when you first change to the remote source and and to the lo
 
 Remote change directory:
 ```
-ftp>cd /home/youser/vib2d/icons
+ftp>cd /home/youser/foobar/icons
 ```
 
 Local change directory (path must exist already) - e.g.:
 ```
-ftp>lcd c:/project/vib2d/icons
+ftp>lcd c:/project/foobar/icons
 ```
 
 Get the sprite files from the current remote directory to your local machine:
