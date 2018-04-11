@@ -52,7 +52,7 @@ file:\\v0t0020a.adr.admin.ch\kogis\igeb\BGDI\bgdiscratch\vib2d\icons\svg
 Start a PuTTY session on `data-1.dev.lt.admin.ch` and copy the SVG icons from the scratch folder to your Linux instance (example user@ip, path: youser@192.168.1.123, ~/vib2d/icons/svg):
 
 ```bash
-$ scp -r /var/local/scratch/vib2d/icons/svg youser@192.168.1.123:/home/youser/vib2d/icons/svg
+$ scp -r /var/local/scratch/vib2d/icons/svg youser@192.168.1.123:/home/youser/vib2d/icons
 ```
 
 *to be continued...*
