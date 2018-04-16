@@ -11,5 +11,5 @@ Building tileserver-gl
 ERROR: Cannot locate specified Dockerfile: Dockerfile
 Makefile:37: recipe for target 'dockerrun' failed
 ``` 
-HOW TO RESOLVE: Initialize the submodule using `ERROR: Cannot locate specified Dockerfile: Dockerfile`
+HOW TO RESOLVE: Initialize the submodule using `git submodule init && git submodule update`
   
