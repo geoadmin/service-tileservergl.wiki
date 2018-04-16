@@ -28,5 +28,7 @@ ERROR: Service 'tileserver-gl' failed to build: Get https://registry-1.docker.io
 Makefile:37: recipe for target 'dockerrun' failed
 ```
 **OS**: Ubuntu of bund
+
 **Reason**: You probably have installed docker with `apt-get install docker`, this command install a very old version of docker.
+
 **How to resolve**: `sudo apt-get remove docker` then `reboot`
