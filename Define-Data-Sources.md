@@ -1,4 +1,4 @@
-1. Open `Sources` dialog via buttom in the top navigation bar
+1. Open `Sources` dialog via button in the top navigation bar
 2. Define source name in the `Source ID` field
 3. Choose the [source type](https://www.mapbox.com/mapbox-gl-js/style-spec#sources) in the `Source Type` field
    * Vector: A vector tile source. Tiles must be in Mapbox Vector Tile format
